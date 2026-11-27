@@ -1,0 +1,402 @@
+/* ==========================================================================
+   Admax International Education Consultancy - Custom Styles
+   Matches the reference color palette, typography, and micro-interactions.
+   ========================================================================== */
+
+:root {
+  --admax-blue: #014DB5;
+  --admax-navy: #0f2c58;
+  --admax-dark: #000316;
+  --admax-red: #FD0000;
+  --admax-sand: #c6c0a8;
+  --admax-muted: #898a9c;
+  --admax-gradient: linear-gradient(to right top, #014BB0, #022ffc, #064fa0, #07286b, #014DB5);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Space Grotesk", sans-serif;
+  color: var(--admax-dark);
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* ==================== CUSTOM UTILITY BACKGROUNDS ==================== */
+.bg-admax-gradient {
+  background-image: var(--admax-gradient);
+}
+
+/* ==================== TOPBAR SOCIAL ICONS ==================== */
+.social-circle-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background-color: #ffffff;
+  border: 3px solid var(--admax-sand);
+  transition: transform 0.4s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.social-circle-btn i {
+  transition: transform 0.5s ease, color 0.3s ease;
+}
+
+.social-circle-btn:hover {
+  border-color: var(--admax-blue);
+}
+
+.social-circle-btn:hover i {
+  transform: rotateY(360deg);
+  color: var(--admax-sand) !important;
+}
+
+/* ==================== NAVBAR & DROPDOWN MENUS ==================== */
+.site-header {
+  background: #ffffff;
+  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.site-header.is-sticky {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 50;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.2);
+}
+
+.nav-link-text {
+  position: relative;
+  display: inline-block;
+}
+
+.nav-link-text::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background-color: var(--admax-blue);
+  transition: width 0.3s ease;
+}
+
+.desktop-nav-item:hover > a .nav-link-text::before,
+.desktop-nav-item > a:focus-visible .nav-link-text::before {
+  width: 16px;
+}
+
+.desktop-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 215px;
+  max-height: 420px;
+  overflow-y: auto;
+  background-color: #ffffff;
+  border-top: 4px solid var(--admax-blue);
+  box-shadow: 0 3px 12px rgba(9, 50, 131, 0.2);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+  z-index: 60;
+}
+
+.desktop-nav-item:hover .desktop-dropdown,
+.desktop-nav-item:focus-within .desktop-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.desktop-dropdown a {
+  display: block;
+  padding: 10px 14px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #000000;
+  text-align: left;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.desktop-dropdown a:hover {
+  background-color: var(--admax-red);
+  color: #ffffff;
+}
+
+/* ==================== MOBILE SLIDE-IN DRAWER ==================== */
+.mobile-drawer {
+  transform: translateX(-100%);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 8px 0 24px rgba(0, 0, 0, 0.35);
+}
+
+.mobile-drawer.is-open {
+  transform: translateX(0);
+}
+
+.mobile-backdrop {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.mobile-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.mobile-submenu {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+
+.mobile-submenu.is-open {
+  max-height: 700px;
+}
+
+/* ==================== HERO SLIDER ==================== */
+.hero-slider {
+  position: relative;
+  height: 440px;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .hero-slider {
+    height: 650px;
+  }
+}
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.85s ease, transform 1s ease;
+  transform: scale(1.03);
+}
+
+.hero-slide.is-active {
+  opacity: 1;
+  visibility: visible;
+  transform: scale(1);
+  z-index: 2;
+}
+
+.hero-slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(1, 12, 41, 0.5);
+  z-index: 1;
+}
+
+.hero-slide-content {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.7s ease 0.2s, transform 0.7s ease 0.2s;
+}
+
+.hero-slide.is-active .hero-slide-content {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-nav-btn {
+  opacity: 0.75;
+  transition: opacity 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
+}
+
+@media (min-width: 1024px) {
+  .hero-nav-btn {
+    opacity: 0;
+  }
+  .hero-slider:hover .hero-nav-btn,
+  .hero-slider:focus-within .hero-nav-btn {
+    opacity: 1;
+  }
+}
+
+/* ==================== STUDY ABROAD DESTINATION CARDS ==================== */
+.destination-card {
+  height: 350px;
+  background-color: #ffffff;
+  border: 2px solid var(--admax-blue);
+  border-radius: 10px;
+  box-shadow: 0 0 20px 3px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: transform 0.3s ease, background-color 0.35s ease, border-color 0.35s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.destination-card:hover,
+.destination-card:focus-within {
+  transform: scale(1.03);
+  background-color: var(--admax-red);
+  border-color: var(--admax-red);
+}
+
+.destination-card-img {
+  height: 200px;
+  width: 100%;
+  background-color: #dddddd;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  flex-shrink: 0;
+  transition: height 0.55s ease, opacity 0.45s ease;
+}
+
+.destination-card:hover .destination-card-img,
+.destination-card:focus-within .destination-card-img {
+  height: 0;
+  opacity: 0;
+}
+
+.destination-card-title {
+  color: var(--admax-dark);
+  transition: color 0.3s ease;
+}
+
+.destination-card:hover .destination-card-title,
+.destination-card:focus-within .destination-card-title {
+  color: #ffffff;
+}
+
+.destination-tag-pill {
+  padding: 5px 16px;
+  background: #ffffff;
+  border-radius: 100px;
+  color: #1c2539;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid var(--admax-blue);
+  box-shadow: 0 7px 18px rgba(24, 16, 16, 0.05);
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.destination-card:hover .destination-tag-pill,
+.destination-card:focus-within .destination-tag-pill {
+  background-color: var(--admax-sand);
+  color: var(--admax-blue);
+  border-color: var(--admax-sand);
+  box-shadow: 0 0 10px var(--admax-sand);
+}
+
+.destination-card-exp {
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: opacity 0.5s ease 0.1s, max-height 0.5s ease;
+}
+
+.destination-card:hover .destination-card-exp,
+.destination-card:focus-within .destination-card-exp {
+  opacity: 1;
+  max-height: 240px;
+}
+
+/* ==================== OUR SERVICES CARDS ==================== */
+.service-card {
+  min-height: 330px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+  border: 1px solid transparent;
+  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.service-card:hover {
+  border-color: var(--admax-sand);
+  transform: translateY(-5px);
+  box-shadow: 0 16px 36px rgba(1, 77, 181, 0.12);
+}
+
+/* ==================== ADMAX SIGNATURE EXPLORE BUTTON ==================== */
+.explore-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  background-color: var(--admax-red);
+  color: #ffffff;
+  border-radius: 30px;
+  padding: 16px 22px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  overflow: hidden;
+  z-index: 1;
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.explore-btn::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 50px;
+  height: 50px;
+  background-color: var(--admax-sand);
+  border-radius: 30px;
+  z-index: -1;
+  transition: width 0.35s ease;
+}
+
+.explore-btn:hover::before {
+  width: 100%;
+}
+
+.explore-btn:hover {
+  color: #000316;
+}
+
+/* ==================== TESTIMONIAL SLIDER ==================== */
+.testimonial-slide {
+  display: none;
+  animation: fadeInSlide 0.55s ease;
+}
+
+.testimonial-slide.is-active {
+  display: block;
+}
+
+@keyframes fadeInSlide {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==================== SCROLL TO TOP BUTTON ==================== */
+.go-top-btn {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(16px);
+  transition: all 0.3s ease;
+}
+
+.go-top-btn.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}

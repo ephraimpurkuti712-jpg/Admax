@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admax International Education Consultancy Pvt. Ltd. │ #1 Overseas Education Consultant</title>
+  <meta
+    name="description"
+    content="Admax International Education Consultancy Pvt. Ltd. - Best Education Consultant in Nepal for Study Abroad counseling, university admissions, visa assistance, and test preparation."
+  />
+
+  <!-- Google Fonts: Space Grotesk (primary), Roboto, Open Sans & Mulish -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700&family=Open+Sans:wght@400;600;700&family=Roboto:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- FontAwesome 6 (Social & Brand Icons) -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Tailwind CSS (Play CDN - no build step required) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            admaxBlue: "#014DB5",
+            admaxNavy: "#0f2c58",
+            admaxRed: "#FD0000",
+            admaxSand: "#c6c0a8",
+            admaxDark: "#000316"
+          },
+          fontFamily: {
+            space: ['"Space Grotesk"', "sans-serif"],
+            roboto: ['"Roboto"', "sans-serif"],
+            opensans: ['"Open Sans"', "sans-serif"],
+            mulish: ['"Mulish"', "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-white text-admaxDark antialiased">
+
+  <!-- ==================== TOPBAR SECTION ==================== -->
+  <!-- Hidden on mobile (< 768px) matching reference .displaynoneinmobile behavior -->
+  <div class="hidden md:block bg-admaxBlue text-white text-sm leading-10">
+    <div class="max-w-[1200px] mx-auto px-4 py-1.5 flex items-center justify-between">
+      <!-- Left Contact Links -->
+      <ul class="flex items-center gap-8 font-opensans">
+        <li>
+          <a href="tel:+9779851409907" class="inline-flex items-center gap-2 text-white hover:text-admaxSand transition-colors">
+            <span class="w-6 h-6 rounded-full bg-white/15 inline-flex items-center justify-center text-xs">
+              <i class="fa-solid fa-phone"></i>
+            </span>
+            <span>+977-9851409907</span>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:Info.admaxeducation@gmail.com" class="inline-flex items-center gap-2 text-white hover:text-admaxSand transition-colors">
+            <span class="w-6 h-6 rounded-full bg-white/15 inline-flex items-center justify-center text-xs">
+              <i class="fa-solid fa-envelope"></i>
+            </span>
+            <span>Info.admaxeducation@gmail.com</span>
+          </a>
+        </li>
+      </ul>
+
+      <!-- Right Social Circles -->
+      <ul class="flex items-center gap-2.5">
+        <li>
+          <a
+            href="https://www.facebook.com/AdmaxIntEduConsultancy"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+            class="social-circle-btn"
+          >
+            <i class="fa-brands fa-facebook-f text-[#3b5998] text-[15px]"></i>
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.tiktok.com/@admaxconsultancy"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="TikTok"
+            class="social-circle-btn"
+          >
+            <i class="fa-brands fa-tiktok text-black text-[15px]"></i>
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://www.instagram.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            class="social-circle-btn"
+          >
+            <i class="fa-brands fa-instagram text-[#e1306c] text-[15px]"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ==================== NAVBAR / HEADER SECTION ==================== -->
+  <div id="header-spacer"></div>
+  <header id="site-header" class="site-header relative z-40 border-b border-gray-100">
+    <div class="max-w-[1200px] mx-auto px-4 flex items-center justify-between h-[84px] md:h-[100px]">
+      <!-- Brand Logo -->
+      <a href="#home" class="flex items-center shrink-0">
+        <!-- SWAP LOGO HERE: Replace assets/images/admax-logo-placeholder.svg with your own logo file (e.g. assets/images/admax-logo.png) -->
+        <img
+          src="assets/images/admax-logo-placeholder.svg"
+          alt="Admax International Education Consultancy Logo"
+          class="h-14 md:h-16 w-auto object-contain"
+        />
+      </a>
+
+      <!-- Mobile Hamburger Button (visible below lg / 1024px) -->
+      <button
+        id="mobile-menu-open"
+        type="button"
+        aria-label="Open navigation menu"
+        class="lg:hidden w-10 h-10 rounded-full border-2 border-admaxBlue text-admaxBlue inline-flex items-center justify-center hover:bg-admaxBlue hover:text-white transition-colors"
+      >
+        <i class="fa-solid fa-bars text-base"></i>
+      </button>
+
+      <!-- Desktop Primary Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden lg:block">
+        <ul class="flex items-center gap-6 font-roboto font-semibold uppercase text-[14px] tracking-wide">
+          <li class="desktop-nav-item relative py-8">
+            <a href="#home" class="text-black hover:text-admaxBlue transition-colors">
+              <span class="nav-link-text">Home</span>
+            </a>
+          </li>
+
+          <!-- About Us Dropdown -->
+          <li class="desktop-nav-item relative py-8">
+            <a href="#why-choose" class="text-black hover:text-admaxBlue transition-colors inline-flex items-center gap-1.5">
+              <span class="nav-link-text">About Us</span>
+              <i class="fa-solid fa-angle-down text-xs"></i>
+            </a>
+            <ul class="desktop-dropdown">
+              <li><a href="#why-choose">About Us?</a></li>
+              <li><a href="#services">Our Services</a></li>
+              <li><a href="#testimonials">Student Stories</a></li>
+            </ul>
+          </li>
+
+          <!-- Study Abroad Dropdown (15 Countries) -->
+          <li class="desktop-nav-item relative py-8">
+            <a href="#destinations" class="text-black hover:text-admaxBlue transition-colors inline-flex items-center gap-1.5">
+              <span class="nav-link-text">Study Abroad</span>
+              <i class="fa-solid fa-angle-down text-xs"></i>
+            </a>
+            <ul class="desktop-dropdown">
+              <li><a href="#destinations" data-open-destination="united-states">United States</a></li>
+              <li><a href="#destinations" data-open-destination="canada">Canada</a></li>
+              <li><a href="#destinations" data-open-destination="united-kingdom">United Kingdom</a></li>
+              <li><a href="#destinations" data-open-destination="australia">Australia</a></li>
+              <li><a href="#destinations" data-open-destination="lithuania">Lithuania</a></li>
+              <li><a href="#destinations" data-open-destination="hungary">Hungary</a></li>
+              <li><a href="#destinations" data-open-destination="germany">Germany</a></li>
+              <li><a href="#destinations" data-open-destination="italy">Italy</a></li>
+              <li><a href="#destinations" data-open-destination="spain">Spain</a></li>
+              <li><a href="#destinations" data-open-destination="uae">UAE</a></li>
+              <li><a href="#destinations" data-open-destination="ireland">Ireland</a></li>
+              <li><a href="#destinations" data-open-destination="norway">Norway</a></li>
+              <li><a href="#destinations" data-open-destination="finland">Finland</a></li>
+              <li><a href="#destinations" data-open-destination="georgia">Georgia</a></li>
+              <li><a href="#destinations" data-open-destination="albania">Albania</a></li>
+            </ul>
+          </li>
+
+          <!-- Language Training Dropdown -->
+          <li class="desktop-nav-item relative py-8">
+            <a href="#services" class="text-black hover:text-admaxBlue transition-colors inline-flex items-center gap-1.5">
+              <span class="nav-link-text">Language Training</span>
+              <i class="fa-solid fa-angle-down text-xs"></i>
+            </a>
+            <ul class="desktop-dropdown">
+              <li><a href="#services">IELTS</a></li>
+              <li><a href="#services">PTE</a></li>
+              <li><a href="#services">OET</a></li>
+              <li><a href="#services">TOEFL</a></li>
+              <li><a href="#services">GRE</a></li>
+              <li><a href="#services">German Languages</a></li>
+            </ul>
+          </li>
+
+          <li class="desktop-nav-item relative py-8">
+            <a href="#testimonials" class="text-black hover:text-admaxBlue transition-colors">
+              <span class="nav-link-text">Gallery</span>
+            </a>
+          </li>
+
+          <li class="desktop-nav-item relative py-8">
+            <a href="#contact" class="text-black hover:text-admaxBlue transition-colors">
+              <span class="nav-link-text">Contact Us</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== MOBILE DRAWER MENU ==================== -->
+  <div id="mobile-backdrop" class="mobile-backdrop fixed inset-0 bg-black/50 z-50"></div>
+  <aside
+    id="mobile-drawer"
+    class="mobile-drawer fixed top-0 left-0 h-full w-[280px] bg-white z-[60] overflow-y-auto"
+    aria-hidden="true"
+    aria-label="Mobile Navigation"
+  >
+    <!-- Close Button (matches reference .closeThes style) -->
+    <div class="flex items-center justify-between px-4 py-4 border-b border-gray-200 bg-[#fafafa]">
+      <span class="font-space font-bold text-admaxBlue text-lg">ADMAX MENU</span>
+      <button
+        id="mobile-menu-close"
+        type="button"
+        aria-label="Close navigation menu"
+        class="w-8 h-8 bg-admaxNavy text-white inline-flex items-center justify-center rounded"
+      >
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <ul class="divide-y divide-gray-200 font-roboto">
+      <li>
+        <a href="#home" class="block px-4 py-3.5 text-[17px] font-bold text-admaxBlue hover:bg-gray-50">Home</a>
+      </li>
+
+      <!-- Mobile About Us Accordion -->
+      <li>
+        <a
+          href="#"
+          data-mobile-toggle="mob-about"
+          aria-expanded="false"
+          class="flex items-center justify-between px-4 py-3.5 text-[17px] font-bold text-admaxBlue hover:bg-gray-50"
+        >
+          <span>About Us</span>
+          <i class="fa-solid fa-angle-down mobile-chevron text-admaxNavy text-sm transition-transform"></i>
+        </a>
+        <ul id="mob-about" class="mobile-submenu bg-gray-50 divide-y divide-gray-200">
+          <li><a href="#why-choose" class="block px-6 py-2.5 text-sm text-admaxBlue">About Us?</a></li>
+          <li><a href="#services" class="block px-6 py-2.5 text-sm text-admaxBlue">Our Services</a></li>
+        </ul>
+      </li>
+
+      <!-- Mobile Study Abroad Accordion -->
+      <li>
+        <a
+          href="#"
+          data-mobile-toggle="mob-study"
+          aria-expanded="false"
+          class="flex items-center justify-between px-4 py-3.5 text-[17px] font-bold text-admaxBlue hover:bg-gray-50"
+        >
+          <span>Study Abroad</span>
+          <i class="fa-solid fa-angle-down mobile-chevron text-admaxNavy text-sm transition-transform"></i>
+        </a>
+        <ul id="mob-study" class="mobile-submenu bg-gray-50 divide-y divide-gray-200">
+          <li><a href="#destinations" class="block px-6 py-2.5 text-sm text-admaxBlue">United States</a></li>
+          <li><a href="#destinations" class="block px-6 py-2.5 text-sm text-admaxBlue">Canada</a></li>
+          <li><a href="#destinations" class="block px-6 py-2.5 text-sm text-admaxBlue">United Kingdom</a></li>
+          <li><a href="#destinations" class="block px-6 py-2.5 text-sm text-admaxBlue">Australia</a></li>
+          <li><a href="#destinations" class="block px-6 py-2.5 text-sm text-admaxBlue">Lithuania</a></li>
+          <li><a href="#destinations" class="block px-6 py-2.5 text-sm text-admaxBlue">Hungary</a></li>
+          <li><a href="#destinations" class="block px-6 py-2.5 text-sm text-admaxBlue">Germany</a></li>
+          <li><a href="#destinations" class="block px-6 py-2.5 text-sm text-admaxBlue">Italy</a></li>
+          <li><a href="#destinations" class="block px-6 py-2.5 text-sm text-admaxBlue">Spain</a></li>
+          <li><a href="#destinations" class="block px-6 py-2.5 text-sm text-admaxBlue">UAE</a></li>
+          <li><a href="#destinations" class="block px-6 py-2.5 text-sm text-admaxBlue">Ireland</a></li>
+          <li><a href="#destinations" class="block px-6 py-2.5 text-sm text-admaxBlue">Norway</a></li>
+          <li><a href="#destinations" class="block px-6 py-2.5 text-sm text-admaxBlue">Finland</a></li>
+          <li><a href="#destinations" class="block px-6 py-2.5 text-sm text-admaxBlue">Georgia</a></li>
+          <li><a href="#destinations" class="block px-6 py-2.5 text-sm text-admaxBlue">Albania</a></li>
+        </ul>
+      </li>
+
+      <!-- Mobile Language Training Accordion -->
+      <li>
+        <a
+          href="#"
+          data-mobile-toggle="mob-lang"
+          aria-expanded="false"
+          class="flex items-center justify-between px-4 py-3.5 text-[17px] font-bold text-admaxBlue hover:bg-gray-50"
+        >
+          <span>Language Training</span>
+          <i class="fa-solid fa-angle-down mobile-chevron text-admaxNavy text-sm transition-transform"></i>
+        </a>
+        <ul id="mob-lang" class="mobile-submenu bg-gray-50 divide-y divide-gray-200">
+          <li><a href="#services" class="block px-6 py-2.5 text-sm text-admaxBlue">IELTS</a></li>
+          <li><a href="#services" class="block px-6 py-2.5 text-sm text-admaxBlue">PTE</a></li>
+          <li><a href="#services" class="block px-6 py-2.5 text-sm text-admaxBlue">OET</a></li>
+          <li><a href="#services" class="block px-6 py-2.5 text-sm text-admaxBlue">TOEFL</a></li>
+          <li><a href="#services" class="block px-6 py-2.5 text-sm text-admaxBlue">GRE</a></li>
+          <li><a href="#services" class="block px-6 py-2.5 text-sm text-admaxBlue">German Languages</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a href="#testimonials" class="block px-4 py-3.5 text-[17px] font-bold text-admaxBlue hover:bg-gray-50">Gallery</a>
+      </li>
+      <li>
+        <a href="#contact" class="block px-4 py-3.5 text-[17px] font-bold text-admaxBlue hover:bg-gray-50">Contact Us</a>
+      </li>
+    </ul>
+
+    <!-- Mobile Quick Contact Info -->
+    <div class="p-4 mt-4 border-t border-gray-200 text-xs text-gray-600 space-y-2">
+      <p class="font-semibold text-admaxBlue uppercase">Direct Contact</p>
+      <p><i class="fa-solid fa-phone mr-2 text-admaxRed"></i> +977-9851409907</p>
+      <p><i class="fa-solid fa-envelope mr-2 text-admaxRed"></i> Info.admaxeducation@gmail.com</p>
+      <p><i class="fa-solid fa-location-dot mr-2 text-admaxRed"></i> Birgunj / Kathmandu, Nepal</p>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ==================== HERO SLIDER SECTION ==================== -->
+    <section id="home" class="relative">
+      <div id="hero-slider" class="hero-slider bg-admaxNavy" aria-roledescription="carousel" aria-label="Featured Highlights">
+        <!-- Slides injected dynamically from js/data.js -->
+        <div id="hero-slides-container" class="relative w-full h-full"></div>
+
+        <!-- Prev / Next Arrow Controls -->
+        <button
+          id="hero-prev"
+          type="button"
+          aria-label="Previous slide"
+          class="hero-nav-btn absolute left-4 md:left-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full border-2 border-gray-300/80 text-gray-200 hover:bg-white hover:text-admaxBlue inline-flex items-center justify-center"
+        >
+          <i class="fa-solid fa-arrow-left text-sm"></i>
+        </button>
+        <button
+          id="hero-next"
+          type="button"
+          aria-label="Next slide"
+          class="hero-nav-btn absolute right-4 md:right-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full border-2 border-gray-300/80 text-gray-200 hover:bg-white hover:text-admaxBlue inline-flex items-center justify-center"
+        >
+          <i class="fa-solid fa-arrow-right text-sm"></i>
+        </button>
+
+        <!-- Pagination Dots -->
+        <div class="absolute bottom-6 left-0 right-0 z-20">
+          <div id="hero-dots" class="max-w-[1200px] mx-auto px-4 flex items-center gap-2.5"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WELCOME & STUDY ABROAD DESTINATIONS SECTION ==================== -->
+    <section id="destinations" class="py-14 bg-white">
+      <div class="max-w-[1200px] mx-auto px-4">
+        <!-- Welcome Heading & Slogan -->
+        <div class="text-center max-w-4xl mx-auto mb-8">
+          <h1 class="font-space text-[23px] font-bold text-black mb-3">
+            Welcome to Admax International Education Consultancy Pvt. Ltd.
+          </h1>
+          <p class="text-[15px] sm:text-base text-black/90 leading-relaxed mb-3">
+            Achieve academic success with the help of seasoned professionals who understand the challenges students face.
+            From time management tips to in-depth subject tutoring, our expert guidance empowers you to excel
+            confidently in your studies and reach your educational goals.
+          </p>
+          <p class="font-space text-[18px] font-bold uppercase text-black tracking-wide">
+            #1 Overseas Education Consultant
+          </p>
+        </div>
+
+        <!-- Category / Region Filter Pills -->
+        <div class="flex flex-wrap justify-center gap-2 mb-8" role="tablist" aria-label="Destination filters">
+          <button
+            type="button"
+            data-region-filter="*"
+            class="rounded-full px-4 py-2.5 text-[15px] font-semibold uppercase tracking-wide bg-[#FD0000] text-white transition-colors"
+          >
+            STUDY ABROAD
+          </button>
+          <button
+            type="button"
+            data-region-filter="english"
+            class="rounded-full px-4 py-2.5 text-[15px] font-semibold uppercase tracking-wide text-[#444444] hover:bg-[#FD0000] hover:text-white transition-colors"
+          >
+            USA / UK / Canada / AU / IE
+          </button>
+          <button
+            type="button"
+            data-region-filter="europe"
+            class="rounded-full px-4 py-2.5 text-[15px] font-semibold uppercase tracking-wide text-[#444444] hover:bg-[#FD0000] hover:text-white transition-colors"
+          >
+            Europe
+          </button>
+          <button
+            type="button"
+            data-region-filter="other"
+            class="rounded-full px-4 py-2.5 text-[15px] font-semibold uppercase tracking-wide text-[#444444] hover:bg-[#FD0000] hover:text-white transition-colors"
+          >
+            UAE &amp; Georgia
+          </button>
+        </div>
+
+        <!-- 3-Column Study Abroad Destinations Grid (rendered by js/main.js) -->
+        <div id="destinations-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+      </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US SECTION ==================== -->
+    <section id="why-choose" class="bg-admax-gradient text-white">
+      <div class="max-w-[1200px] mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 items-stretch">
+          <!-- Left Text Content -->
+          <div class="px-6 sm:px-10 py-12 lg:py-16 flex flex-col justify-center">
+            <h2 class="font-space text-[28px] sm:text-[31px] font-bold leading-snug mb-6 text-white">
+              Study Abroad with Admax International Education Consultancy
+            </h2>
+            <p class="text-white/95 text-[17px] sm:text-[19px] leading-relaxed text-justify">
+              At Admax International Education Consultancy, we are committed to empowering students to achieve their
+              academic and career aspirations by providing expert guidance and support for studying abroad. With years
+              of experience in the education consultancy industry, we specialize in connecting students with top-tier
+              universities and institutions worldwide.
+            </p>
+            <div class="mt-8">
+              <a href="#contact" class="explore-btn">
+                <span>Book a Consultation</span>
+                <i class="fa-solid fa-chevron-right text-xs"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Feature Image -->
+          <div class="min-h-[300px] lg:min-h-[420px]">
+            <!-- SWAP PHOTO HERE: Replace with your own office / counseling photo e.g. assets/images/why-choose.jpg -->
+            <img
+              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80"
+              alt="Admax counselors guiding students on study abroad pathways"
+              class="w-full h-full object-cover"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== OUR SERVICES SECTION ==================== -->
+    <section id="services" class="py-[70px] bg-white">
+      <div class="max-w-[1200px] mx-auto px-4">
+        <div class="text-center mb-12">
+          <p class="font-space text-[18px] font-bold uppercase text-black tracking-wide">
+            Our Services
+          </p>
+        </div>
+
+        <!-- 6 Service Cards Grid (rendered by js/main.js) -->
+        <div id="services-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS SECTION ==================== -->
+    <section id="testimonials" class="bg-admax-gradient py-16 text-white">
+      <div class="max-w-[1200px] mx-auto px-4">
+        <div class="text-center mb-8">
+          <h2 class="font-space text-[28px] sm:text-[31px] font-bold text-white mb-5">
+            What Our Students Says?
+          </h2>
+          <hr class="border-white/25 max-w-4xl mx-auto" />
+        </div>
+
+        <!-- Centered Testimonial Carousel (max-w-[650px]) -->
+        <div id="testimonials-wrapper" class="relative max-w-[650px] mx-auto text-center px-4 sm:px-10">
+          <div id="testimonials-container"></div>
+
+          <!-- Prev / Next Testimonial Buttons -->
+          <button
+            id="testimonial-prev"
+            type="button"
+            aria-label="Previous testimonial"
+            class="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded-full border border-white/40 text-white hover:bg-white hover:text-admaxBlue transition-colors absolute left-0 top-1/2 -translate-y-1/2"
+          >
+            <i class="fa-solid fa-chevron-left text-xs"></i>
+          </button>
+          <button
+            id="testimonial-next"
+            type="button"
+            aria-label="Next testimonial"
+            class="hidden sm:inline-flex items-center justify-center w-9 h-9 rounded-full border border-white/40 text-white hover:bg-white hover:text-admaxBlue transition-colors absolute right-0 top-1/2 -translate-y-1/2"
+          >
+            <i class="fa-solid fa-chevron-right text-xs"></i>
+          </button>
+
+          <!-- Pagination Dots -->
+          <div id="testimonial-dots" class="flex items-center justify-center gap-2.5 mt-6"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONSULTATION / CONTACT FORM SECTION ==================== -->
+    <!-- Interactive inquiry section styled with Admax's contact-us form palette (#014DB5, #c6c0a8, #FD0000) -->
+    <section id="contact" class="py-16 bg-gray-50 border-t border-gray-200">
+      <div class="max-w-[1000px] mx-auto px-4">
+        <div class="text-center mb-10">
+          <p class="font-space text-[18px] font-bold uppercase text-black tracking-wide mb-2">
+            Start Your Journey
+          </p>
+          <h2 class="font-space text-2xl sm:text-3xl font-bold text-admaxBlue">
+            Book Your Free Study Abroad Consultation
+          </h2>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg border border-gray-200 p-6 sm:p-10">
+          <form id="consultation-form" novalidate class="space-y-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <div>
+                <label for="contact-name" class="block text-sm font-semibold text-admaxDark mb-1.5">Full Name *</label>
+                <input
+                  id="contact-name"
+                  name="name"
+                  type="text"
+                  required
+                  placeholder="Enter your full name"
+                  class="w-full rounded-md bg-admaxSand/35 border border-admaxSand px-4 py-3 text-sm text-admaxDark placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-admaxBlue focus:bg-white transition"
+                />
+              </div>
+              <div>
+                <label for="contact-email" class="block text-sm font-semibold text-admaxDark mb-1.5">Email Address *</label>
+                <input
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  required
+                  placeholder="you@example.com"
+                  class="w-full rounded-md bg-admaxSand/35 border border-admaxSand px-4 py-3 text-sm text-admaxDark placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-admaxBlue focus:bg-white transition"
+                />
+              </div>
+              <div>
+                <label for="contact-phone" class="block text-sm font-semibold text-admaxDark mb-1.5">Phone Number *</label>
+                <input
+                  id="contact-phone"
+                  name="phone"
+                  type="tel"
+                  required
+                  placeholder="+977-98XXXXXXXX"
+                  class="w-full rounded-md bg-admaxSand/35 border border-admaxSand px-4 py-3 text-sm text-admaxDark placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-admaxBlue focus:bg-white transition"
+                />
+              </div>
+              <div>
+                <label for="contact-subject" class="block text-sm font-semibold text-admaxDark mb-1.5">Preferred Destination / Course</label>
+                <input
+                  id="contact-subject"
+                  name="subject"
+                  type="text"
+                  placeholder="e.g. United Kingdom, IELTS Preparation"
+                  class="w-full rounded-md bg-admaxSand/35 border border-admaxSand px-4 py-3 text-sm text-admaxDark placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-admaxBlue focus:bg-white transition"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label for="contact-message" class="block text-sm font-semibold text-admaxDark mb-1.5">Your Message *</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="4"
+                required
+                placeholder="Tell us about your academic background, preferred country, or test preparation needs..."
+                class="w-full rounded-md bg-admaxSand/35 border border-admaxSand px-4 py-3 text-sm text-admaxDark placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-admaxBlue focus:bg-white transition"
+              ></textarea>
+            </div>
+
+            <div class="pt-2">
+              <button type="submit" class="explore-btn">
+                <span>Send Message</span>
+                <i class="fa-solid fa-chevron-right text-xs"></i>
+              </button>
+            </div>
+
+            <div id="form-status" class="hidden" role="alert"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER SECTION ==================== -->
+  <footer id="intel-footer" class="bg-admaxRed text-white">
+    <!-- Top White Footer Grid -->
+    <div class="bg-white py-20">
+      <div class="max-w-[1200px] mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+          <!-- Column 1: Logo -->
+          <div>
+            <a href="#home" class="inline-block mb-4">
+              <!-- SWAP LOGO HERE: Replace with your official Admax logo -->
+              <img
+                src="assets/images/admax-logo-placeholder.svg"
+                alt="Admax International Education Consultancy"
+                class="w-full max-w-[260px] h-auto"
+              />
+            </a>
+            <hr class="border-gray-200 mt-3" />
+          </div>
+
+          <!-- Column 2: About Us -->
+          <div>
+            <h3 class="font-space text-[22px] font-bold text-admaxBlue mb-6">About Us</h3>
+            <ul class="space-y-2">
+              <li>
+                <a href="#why-choose" class="text-admaxBlue font-semibold text-base hover:pl-1.5 transition-all inline-block">
+                  About Us?
+                </a>
+              </li>
+              <li>
+                <a href="#services" class="text-admaxBlue font-semibold text-base hover:pl-1.5 transition-all inline-block">
+                  Our Team &amp; Services
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Contact Us -->
+          <div>
+            <h3 class="font-space text-[22px] font-bold text-admaxBlue mb-6">Contact Us</h3>
+            <ul class="space-y-2">
+              <li>
+                <a href="tel:015347385" class="text-admaxBlue font-semibold text-base hover:pl-1.5 transition-all inline-block">
+                  01-5347385
+                </a>
+              </li>
+              <li>
+                <a href="tel:+9779851409907" class="text-admaxBlue font-semibold text-base hover:pl-1.5 transition-all inline-block">
+                  +977-9851409907
+                </a>
+              </li>
+              <li>
+                <span class="text-admaxBlue font-semibold text-base inline-block">
+                  Birgunj / Kathmandu, Nepal
+                </span>
+              </li>
+              <li>
+                <a href="mailto:Info.admaxeducation@gmail.com" class="text-admaxBlue font-semibold text-base hover:pl-1.5 transition-all inline-block break-all">
+                  Info.admaxeducation@gmail.com
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Social Links -->
+          <div>
+            <h3 class="font-space text-[22px] font-bold text-admaxBlue mb-6">Links</h3>
+            <ul class="flex items-center gap-3">
+              <li>
+                <a
+                  href="https://www.facebook.com/AdmaxIntEduConsultancy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Facebook"
+                  class="social-circle-btn"
+                >
+                  <i class="fa-brands fa-facebook-f text-[#3b5998] text-[15px]"></i>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.tiktok.com/@admaxconsultancy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="TikTok"
+                  class="social-circle-btn"
+                >
+                  <i class="fa-brands fa-tiktok text-black text-[15px]"></i>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.instagram.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram"
+                  class="social-circle-btn"
+                >
+                  <i class="fa-brands fa-instagram text-[#e1306c] text-[15px]"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Red Copyright Bar with Sand Border -->
+    <div class="border-t-2 border-admaxSand py-5 text-center px-4">
+      <p class="text-sm font-semibold text-white">
+        Copyright &copy; 2025 Admax International Education Consultancy Pvt. Ltd. │ All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==================== DESTINATION QUICK-VIEW MODAL ==================== -->
+  <div id="destination-modal" class="fixed inset-0 z-[70] hidden items-center justify-center p-4">
+    <div id="destination-modal-backdrop" class="fixed inset-0 bg-black/60 backdrop-blur-sm"></div>
+    <div class="relative z-10 bg-white rounded-xl max-w-xl w-full overflow-hidden shadow-2xl border-2 border-admaxBlue">
+      <button
+        id="destination-modal-close"
+        type="button"
+        aria-label="Close modal"
+        class="absolute top-3 right-3 z-20 w-9 h-9 rounded-full bg-white/90 text-admaxDark hover:bg-admaxRed hover:text-white transition-colors flex items-center justify-center shadow"
+      >
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img id="modal-dest-img" src="" alt="" class="w-full h-52 object-cover" />
+      <div class="p-6">
+        <h3 id="modal-dest-title" class="font-space text-2xl font-bold text-admaxBlue mb-3"></h3>
+        <p id="modal-dest-excerpt" class="text-sm text-gray-700 leading-relaxed mb-4"></p>
+        <ul id="modal-dest-highlights" class="space-y-2 mb-6"></ul>
+        <div class="flex justify-end">
+          <button id="modal-dest-inquire" type="button" class="explore-btn">
+            <span>Apply / Get Free Counseling</span>
+            <i class="fa-solid fa-chevron-right text-xs"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FLOATING GO TO TOP BUTTON ==================== -->
+  <button
+    id="go-top-btn"
+    type="button"
+    aria-label="Scroll to top"
+    class="go-top-btn fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full bg-admaxRed text-white shadow-lg hover:bg-admaxBlue transition-colors flex items-center justify-center"
+  >
+    <i class="fa-solid fa-arrow-up text-sm"></i>
+  </button>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Modular Data & Main Interactivity Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" width="360" height="80" role="img" aria-label="Admax International Education Consultancy Logo Placeholder">
+  <!-- PLACEHOLDER LOGO: Replace this file or update the <img> src in index.html with your official Admax logo -->
+  <rect width="360" height="80" fill="none" />
+  <!-- Emblem / Graduation & Globe Mark -->
+  <g transform="translate(8, 10)">
+    <circle cx="30" cy="30" r="28" fill="#014DB5" />
+    <circle cx="30" cy="30" r="23" fill="none" stroke="#c6c0a8" stroke-width="1.5" stroke-dasharray="3 2" />
+    <!-- Graduation Cap Icon -->
+    <polygon points="30,14 48,23 30,32 12,23" fill="#ffffff" />
+    <path d="M20,27 v9 c0,3.5 4.5,6 10,6 s10,-2.5 10,-6 v-9 l-10,5 z" fill="#c6c0a8" />
+    <line x1="46" y1="24" x2="46" y2="37" stroke="#FD0000" stroke-width="2.5" stroke-linecap="round" />
+    <circle cx="46" cy="38" r="2.2" fill="#FD0000" />
+  </g>
+  <!-- Brand Wordmark -->
+  <text x="78" y="38" font-family="'Space Grotesk', Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="1.5" fill="#014DB5">
+    AD<tspan fill="#FD0000">MAX</tspan>
+  </text>
+  <text x="79" y="55" font-family="'Open Sans', Arial, sans-serif" font-size="10.2" font-weight="600" letter-spacing="0.8" fill="#1c2539">
+    INTERNATIONAL EDUCATION CONSULTANCY
+  </text>
+  <text x="79" y="68" font-family="'Open Sans', Arial, sans-serif" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#014DB5">
+    #1 OVERSEAS EDUCATION CONSULTANT
+  </text>
+</svg>
